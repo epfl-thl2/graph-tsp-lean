@@ -120,6 +120,18 @@ lake comparator --inadvisably-no-sandbox --config comparator.json
 This trusts the project's own build. CI runs this quick check on each push, reusing the outputs of
 earlier runs.
 
+## Registration and publication
+
+* **Palomar.** Commit
+  [`5385103`](https://github.com/epfl-thl2/graph-tsp-lean/tree/5385103b389a5e79e6c74344298b1dd7372956f5)
+  (tag `palomar-v1`) is registered in the [Palomar registry](https://palomar-registry.org/) as
+  [PALOMAR-2026-12-18-000006, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000006&version=1).
+  Palomar checked it with `lake comparator` and the independent kernels con-ron and NanoDa. The
+  commits after it change no Lean code, only documentation: the README and the paper's title
+  footnote.
+* **Hexagon.** The paper is on Hexagon as
+  [hexagon:2612.01946](https://hexagonmath.org/2612.01946).
+
 ## License
 
 The Lean files are under Apache-2.0, see [LICENSE](LICENSE). The paper (`paper/`) and the
